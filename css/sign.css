@@ -1,0 +1,137 @@
+body {
+  background-color: #f0f2f5;
+  font-family: Helvetica, Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.logo {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.logo img {
+  width: 250px;
+}
+
+.signup-box {
+  background-color: white;
+  width: 430px;
+  margin: 20px auto;
+  margin-top: -15px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.signup-box h2 {
+  text-align: center;
+  font-size: 25px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.signup-box p {
+  text-align: center;
+  color: #606770;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background-color: #dadde1;
+  margin-bottom: 15px;
+}
+
+.name-fields {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.name-fields input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccd0d5;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+label {
+  
+  font-size: 13px;
+  color: #606770;
+  margin: 10px 0 5px;
+}
+
+.dob, .gender {
+  margin-top: -5px;
+  display: flex;
+  
+  gap: 10px;
+}
+
+
+select, input {
+  width: 95%;
+  padding: 10px;
+  border: 1px solid #ccd0d5;
+  border-radius: 5px;
+  font-size: 15px;
+  margin-top: 10px;
+}
+
+.gender label {
+  border: 1px solid #ccd0d5;
+  border-radius: 5px;
+  padding: 8px 10px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  
+  font-size: 15px;
+}
+
+.signup-box .policy {
+  text-align: left ;
+  font-size: 11.6px ;
+  color: #777;
+  font-family: Arial, Helvetica, sans-serif;
+  margin-top: 10px;
+}
+
+.signup-box .policy a {
+  color: #385898;
+  text-decoration: none;
+}
+
+.signup-btn {
+  background-color: #00a400;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+  width: 60%;
+  display: block;
+  margin: 10px auto;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.signup-btn:hover {
+  background-color: #039703;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.login-link a {
+  color: #1877f2;
+  font-size: 15px;
+  text-decoration: none;
+}
